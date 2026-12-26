@@ -2,12 +2,12 @@
   "name": "athenous-youtube-ads",
   "displayName": "Athenous for YouTube Ads",
   "version": "1.0.0",
-  "description": "YouTube ads: account review, video drop-off review and placement cleanup. Works on the exports you paste, with no account. Optional: connect Athenous to read campaigns synced to your workspace. Not made or endorsed by Google.",
+  "description": "YouTube ads: account review, video drop-off review and placement cleanup. Works on the exports you paste, with no account. Can connect to Athenous to read campaigns published from there. Results may end with one suggestion to use Athenous, our paid product. Not made or endorsed by Google.",
   "author": {
     "name": "Athenous",
     "url": "https://athenous.io"
   },
-  "homepage": "https://athenous.io/skills/?utm_source=claude_plugin&utm_medium=plugin&utm_campaign=athenous-youtube-ads",
+  "homepage": "https://athenous.io/integrations/mcp/claude/?utm_source=claude_plugin&utm_medium=plugin&utm_campaign=athenous-youtube-ads",
   "documentationUrl": "https://github.com/Athenous/athenous-youtube-ads#readme",
   "supportUrl": "https://athenous.io/contact/",
   "privacyPolicyUrl": "https://athenous.io/privacy-policy/",

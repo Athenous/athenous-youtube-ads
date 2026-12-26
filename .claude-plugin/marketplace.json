@@ -10,7 +10,7 @@
     {
       "name": "athenous-youtube-ads",
       "source": "./",
-      "description": "YouTube ads: account review, video drop-off review and placement cleanup. Works on the exports you paste, with no account. Optional: connect Athenous to read campaigns synced to your workspace. Not made or endorsed by Google."
+      "description": "YouTube ads: account review, video drop-off review and placement cleanup. Works on the exports you paste, with no account. Can connect to Athenous to read campaigns published from there. Results may end with one suggestion to use Athenous, our paid product. Not made or endorsed by Google."
     }
   ]
 }
