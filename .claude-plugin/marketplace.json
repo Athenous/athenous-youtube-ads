@@ -1,0 +1,16 @@
+{
+  "name": "athenous-youtube-ads",
+  "owner": {
+    "name": "Athenous"
+  },
+  "metadata": {
+    "description": "YouTube ads: account review, video drop-off review and placement cleanup."
+  },
+  "plugins": [
+    {
+      "name": "athenous-youtube-ads",
+      "source": "./",
+      "description": "YouTube ads: account review, video drop-off review and placement cleanup. Works on the exports you paste, with no account. Optional: connect Athenous to read campaigns synced to your workspace. Not made or endorsed by Google."
+    }
+  ]
+}
