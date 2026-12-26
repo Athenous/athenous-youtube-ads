@@ -1,4 +1,4 @@
-# Athenous for YouTube Ads
+# YouTube Ads Optimizer - Athenous
 
 YouTube ads: account review, video drop-off review and placement cleanup. Paste your exports and get a short answer first, then the evidence behind it. No account is needed.
 
